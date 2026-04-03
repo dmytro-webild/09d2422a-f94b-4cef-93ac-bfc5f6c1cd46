@@ -170,7 +170,7 @@ export default function LuxuryDentistPage() {
           mediaPosition="right"
           mediaAnimation="slide-up"
           inputPlaceholder="Enter your email"
-          buttonText="Schedule My Consultation"
+          buttonText="Schedule My Exclusive Consultation"
           termsText="We respect your privacy. Unsubscribe anytime. Your smile deserves the best care."
         />
       </div>
